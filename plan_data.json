@@ -1,0 +1,362 @@
+[
+  {
+    "week": 1, "day": 1,
+    "title": "理解什么是'运行代码'",
+    "concept": "Python解释器、print、字符串",
+    "practice": "写3个不同的print语句，让终端输出不同内容；试试print(5+5)和print('5'+'5')有什么区别"
+  },
+  {
+    "week": 1, "day": 2,
+    "title": "理解变量，让数据有名字",
+    "concept": "变量、赋值、数据类型(int/str/float)",
+    "practice": "创建5个变量描述自己（姓名、年龄、城市...），然后用print逐个输出"
+  },
+  {
+    "week": 1, "day": 3,
+    "title": "理解列表，处理一组数据",
+    "concept": "list、索引(从0开始)、len()",
+    "practice": "建一个成绩列表，用索引取第1个/最后1个/用len算人数"
+  },
+  {
+    "week": 1, "day": 4,
+    "title": "理解字典，处理有结构的数据",
+    "concept": "dict、key-value、嵌套结构",
+    "practice": "建一个学生字典（姓名+成绩列表），print单科成绩"
+  },
+  {
+    "week": 1, "day": 5,
+    "title": "综合练习 + Claude Code审阅",
+    "concept": "回顾本周所有概念（print、变量、列表、字典）",
+    "practice": "用列表+字典描述一个班级3个学生的成绩，然后让Claude Code审阅你的代码"
+  },
+  {
+    "week": 2, "day": 1,
+    "title": "理解 if/else，让代码做判断",
+    "concept": "条件判断、比较运算符(> < ==)",
+    "practice": "写一个程序：输入一个分数，判断是及格还是不及格"
+  },
+  {
+    "week": 2, "day": 2,
+    "title": "理解 for 循环，让代码重复做事",
+    "concept": "for-in、遍历、缩进",
+    "practice": "遍历成绩列表，逐个打印'第X个学生：XX分'"
+  },
+  {
+    "week": 2, "day": 3,
+    "title": "循环+判断组合",
+    "concept": "嵌套逻辑、累加器模式",
+    "practice": "统计成绩列表中及格和不及格的人数"
+  },
+  {
+    "week": 2, "day": 4,
+    "title": "理解函数，封装一段逻辑",
+    "concept": "def、参数、return",
+    "practice": "写一个average()函数，输入列表，返回平均分"
+  },
+  {
+    "week": 2, "day": 5,
+    "title": "综合练习：模块化编程",
+    "concept": "模块化思维、函数组合",
+    "practice": "写3个函数分别计算平均分/最高分/及格率，调用它们处理一个成绩列表"
+  },
+  {
+    "week": 3, "day": 1,
+    "title": "读取文本文件",
+    "concept": "open()、文件路径、编码",
+    "practice": "在d:/code下创建一个txt文件，用Python读取并打印内容"
+  },
+  {
+    "week": 3, "day": 2,
+    "title": "写入文本文件",
+    "concept": "write()、w模式 vs a模式",
+    "practice": "把处理结果写入一个新的txt文件"
+  },
+  {
+    "week": 3, "day": 3,
+    "title": "理解CSV格式",
+    "concept": "逗号分隔、行列结构",
+    "practice": "用记事本创建一个简单CSV，用Python逐行读取并打印"
+  },
+  {
+    "week": 3, "day": 4,
+    "title": "CSV数据处理",
+    "concept": "split()、字符串操作",
+    "practice": "读取成绩CSV文件，用之前写的函数计算平均分"
+  },
+  {
+    "week": 3, "day": 5,
+    "title": "数据处理完整流程",
+    "concept": "数据管道思维（读取→处理→写出）",
+    "practice": "从CSV读取 → 分析 → 结果写入新CSV文件"
+  },
+  {
+    "week": 4, "day": 1,
+    "title": "理解版本控制的意义",
+    "concept": "快照、版本、回退",
+    "practice": "向Claude Code提问：'用生活中的例子解释Git是什么'，然后用自己的话总结"
+  },
+  {
+    "week": 4, "day": 2,
+    "title": "第一次 commit",
+    "concept": "git init、git add、git commit",
+    "practice": "在d:/code下把学习文件夹初始化为git仓库，提交你的Python文件"
+  },
+  {
+    "week": 4, "day": 3,
+    "title": "注册GitHub，创建远程仓库",
+    "concept": "remote、push、repository",
+    "practice": "在GitHub网页创建仓库，把本地代码push上去"
+  },
+  {
+    "week": 4, "day": 4,
+    "title": "修改→提交→推送 完整流程",
+    "concept": "Git工作流",
+    "practice": "修改一个文件 → git add → git commit → git push，重复3次感受节奏"
+  },
+  {
+    "week": 4, "day": 5,
+    "title": "在VSCode中使用Git",
+    "concept": "VSCode源代码管理面板",
+    "practice": "纯用VSCode图形界面完成一次提交和推送，不敲命令"
+  },
+  {
+    "week": 5, "day": 1,
+    "title": "VSCode高效快捷键",
+    "concept": "Ctrl+P、Ctrl+Shift+P、Ctrl+/",
+    "practice": "刻意练习5个最常用快捷键，直到不用鼠标也能操作"
+  },
+  {
+    "week": 5, "day": 2,
+    "title": "终端的使用",
+    "concept": "命令行、路径、基本命令",
+    "practice": "在VSCode终端中运行Python文件，用cd命令浏览文件夹"
+  },
+  {
+    "week": 5, "day": 3,
+    "title": "Jupyter Notebook初体验",
+    "concept": "cell、markdown vs code、逐块执行",
+    "practice": "创建第一个.ipynb文件，用code cell写Python代码并逐块运行"
+  },
+  {
+    "week": 5, "day": 4,
+    "title": "Notebook中混合文字和代码",
+    "concept": "可复现的分析文档",
+    "practice": "用markdown cell写分析思路，code cell写代码，交替排列"
+  },
+  {
+    "week": 5, "day": 5,
+    "title": "用Notebook重写CSV分析流程",
+    "concept": "笔记本思维 vs 脚本思维",
+    "practice": "把第3周的分析流程改为Notebook格式，加入文字说明"
+  },
+  {
+    "week": 6, "day": 1,
+    "title": "理解 DataFrame，导入pandas",
+    "concept": "import、pd、DataFrame vs Excel表格",
+    "practice": "用pd.read_csv()读取一个CSV文件，打印出来看看"
+  },
+  {
+    "week": 6, "day": 2,
+    "title": "查看数据全貌",
+    "concept": "head()、info()、describe()、shape",
+    "practice": "对一个CSV文件执行这4个函数，读懂每个函数的输出"
+  },
+  {
+    "week": 6, "day": 3,
+    "title": "选择列和行",
+    "concept": "df['列名']、df.loc[]、df.iloc[]",
+    "practice": "选出特定列、选出前10行、选出满足条件的行"
+  },
+  {
+    "week": 6, "day": 4,
+    "title": "基本统计",
+    "concept": "mean()、sum()、max()、min()、count()",
+    "practice": "对一个数值列，分别计算这些统计量，理解每个的含义"
+  },
+  {
+    "week": 6, "day": 5,
+    "title": "排序和取值",
+    "concept": "sort_values()、nlargest()、nsmallest()",
+    "practice": "找出成绩最高的3个学生、最低的3个学生"
+  },
+  {
+    "week": 7, "day": 1,
+    "title": "条件筛选",
+    "concept": "布尔索引、多重条件(&和|)",
+    "practice": "筛选出'数学>80且英语>75'的学生"
+  },
+  {
+    "week": 7, "day": 2,
+    "title": "字符串筛选",
+    "concept": "str.contains()、str.startswith()",
+    "practice": "筛选名字以'张'开头的学生"
+  },
+  {
+    "week": 7, "day": 3,
+    "title": "分组统计 groupby",
+    "concept": "split-apply-combine模式",
+    "practice": "按班级分组，计算每班各科平均分"
+  },
+  {
+    "week": 7, "day": 4,
+    "title": "聚合函数 agg",
+    "concept": "多指标同时计算",
+    "practice": "一次算出每班的平均分、最高分、人数"
+  },
+  {
+    "week": 7, "day": 5,
+    "title": "透视表和交叉表",
+    "concept": "pivot_table()",
+    "practice": "做一个'班级×科目'的平均分二维表"
+  },
+  {
+    "week": 8, "day": 1,
+    "title": "识别和处理缺失值",
+    "concept": "isnull()、dropna()、fillna()",
+    "practice": "统计每列缺失值数量，分别用删除和填充两种方式处理"
+  },
+  {
+    "week": 8, "day": 2,
+    "title": "数据类型转换",
+    "concept": "astype()、to_datetime()、dtypes",
+    "practice": "把'字符串数字'转为真正的数字类型"
+  },
+  {
+    "week": 8, "day": 3,
+    "title": "重复值处理",
+    "concept": "duplicated()、drop_duplicates()",
+    "practice": "找到并删除重复的行"
+  },
+  {
+    "week": 8, "day": 4,
+    "title": "字符串清洗",
+    "concept": "str.strip()、str.replace()、str.split()",
+    "practice": "清理带空格和特殊符号的文本列"
+  },
+  {
+    "week": 8, "day": 5,
+    "title": "综合清洗实战",
+    "concept": "完整数据清洗流程",
+    "practice": "找一个公开数据集，走完'查看→清洗→验证'全流程"
+  },
+  {
+    "week": 9, "day": 1,
+    "title": "画第一张图",
+    "concept": "plt.subplots()、figure(画布)、axes(坐标系)",
+    "practice": "用5个数据点画一张简单的折线图"
+  },
+  {
+    "week": 9, "day": 2,
+    "title": "柱状图和横向柱状图",
+    "concept": "bar()、barh()",
+    "practice": "画一张班级平均分对比的柱状图"
+  },
+  {
+    "week": 9, "day": 3,
+    "title": "散点图和直方图",
+    "concept": "scatter()、hist()",
+    "practice": "画数学vs英语的散点图，再画成绩分布的直方图"
+  },
+  {
+    "week": 9, "day": 4,
+    "title": "饼图和箱线图",
+    "concept": "pie()、boxplot()",
+    "practice": "画各分数段占比的饼图"
+  },
+  {
+    "week": 9, "day": 5,
+    "title": "多子图布局",
+    "concept": "subplots(nrows, ncols)",
+    "practice": "一张图里放4种子图，分别展示数据的不同维度"
+  },
+  {
+    "week": 10, "day": 1,
+    "title": "标题、轴标签、图例",
+    "concept": "set_title()、set_xlabel()、legend()",
+    "practice": "给之前的图表加上完整的文字说明"
+  },
+  {
+    "week": 10, "day": 2,
+    "title": "颜色与样式",
+    "concept": "color、colormap、linestyle",
+    "practice": "用不同的配色方案美化你的图表"
+  },
+  {
+    "week": 10, "day": 3,
+    "title": "注释与标注",
+    "concept": "annotate()、text()",
+    "practice": "在图表的关键数据点上添加文字注释"
+  },
+  {
+    "week": 10, "day": 4,
+    "title": "导出高清图片",
+    "concept": "savefig()、dpi、bbox_inches",
+    "practice": "把图表导出为PNG，设置分辨率和尺寸"
+  },
+  {
+    "week": 10, "day": 5,
+    "title": "综合：做一张汇报级图表",
+    "concept": "数据+图表+美化的完整流程",
+    "practice": "从CSV读取数据到导出一张精美的图表，全流程走一遍"
+  },
+  {
+    "week": 11, "day": 1,
+    "title": "Mini项目：选择数据集",
+    "concept": "明确分析问题",
+    "practice": "找一个你感兴趣的CSV数据集，写下3个你想用数据回答的问题"
+  },
+  {
+    "week": 11, "day": 2,
+    "title": "Mini项目：数据清洗",
+    "concept": "真实数据清洗实战",
+    "practice": "用第8周学到的技巧，把你的数据集洗干净的"
+  },
+  {
+    "week": 11, "day": 3,
+    "title": "Mini项目：数据探索",
+    "concept": "df.describe()解读 + 分组统计",
+    "practice": "用describe()和groupby探索数据，回答你提出的问题"
+  },
+  {
+    "week": 11, "day": 4,
+    "title": "Mini项目：图表绘制",
+    "concept": "至少3种不同类型的图",
+    "practice": "为你的分析画折线图、柱状图、散点图（至少3张）"
+  },
+  {
+    "week": 11, "day": 5,
+    "title": "Mini项目：整合分析报告",
+    "concept": "Jupyter Notebook报告",
+    "practice": "生成一份.ipynb文件：包含文字说明+代码+图表+分析结论"
+  },
+  {
+    "week": 12, "day": 1,
+    "title": "把项目上传到GitHub",
+    "concept": "README.md、项目展示",
+    "practice": "写好README.md，把第11周的项目完整上传到GitHub"
+  },
+  {
+    "week": 12, "day": 2,
+    "title": "回顾Claude Code使用技巧",
+    "concept": "提问的艺术",
+    "practice": "总结你使用Claude Code最有效的5种提问方式"
+  },
+  {
+    "week": 12, "day": 3,
+    "title": "用Claude Code解读陌生数据集",
+    "concept": "AI辅助数据探索",
+    "practice": "找一个你完全陌生的数据集，让Claude Code帮你理解它"
+  },
+  {
+    "week": 12, "day": 4,
+    "title": "用Claude Code优化项目",
+    "concept": "AI辅助代码优化",
+    "practice": "让Claude Code审查你的项目代码，提出改进建议并实施"
+  },
+  {
+    "week": 12, "day": 5,
+    "title": "总结 + 选择下一步方向",
+    "concept": "回顾12周学习旅程",
+    "practice": "写一篇学习总结，确定下一步要深入的方向（web可视化/自动化报表/机器学习）"
+  }
+]

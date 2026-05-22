@@ -1,0 +1,8 @@
+name = input("请输入你的名字：")
+print("你好" ,name)
+age = int(input("请输入你的年龄："))
+print("你今年"+ str(age) + "岁")
+colour = input("你最爱的颜色是:")
+print(colour , "是个好颜色")
+print("你是" ,name ,"，你今年" ,age ,"岁" "，你最爱",colour)
+print("你十年之后将" ,age + 10 ,"岁")
